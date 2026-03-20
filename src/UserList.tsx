@@ -1,6 +1,6 @@
 import React from "react";
 
-// Definición de la interfaz User
+
 interface User {
   id: number;
   name: string;
@@ -11,10 +11,10 @@ interface User {
 const UserList: React.FC = () => {
   
   const users: User[] = [
-    { id: 1, name: "mayra rodriguez", isActive: true, role: "admin" },
-    { id: 2, name: "wilmara castillo", isActive: false },
-    { id: 3, name: "tania ferrufino", isActive: true, role: "user" },
-    { id: 4, name: "oscar vivas", isActive: false, role: "guest" },
+    { id: 1, name: "Mayra rodriguez", isActive: true, role: "admin" },
+    { id: 2, name: "Wilmara castillo", isActive: false },
+    { id: 3, name: "Tania ferrufino", isActive: true, role: "user" },
+    { id: 4, name: "Oscar vivas", isActive: false, role: "guest" },
   ];
 
   return (
